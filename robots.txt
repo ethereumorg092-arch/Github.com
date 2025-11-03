@@ -1,0 +1,19 @@
+Sitemap: https://registry.platformio.org/sitemap.xml
+
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /*installation$
+Disallow: /*compatibility$
+Disallow: /*examples$
+Disallow: /*examples/*
+Disallow: /*frameworks$
+Disallow: /*versions$
+Disallow: /*authors$
+Disallow: /*insights/*
+Disallow: /*?*
+Disallow: /*.md$
+Disallow: /*.ino$
+Disallow: /*.cpp$
+Disallow: /*.c$
+Disallow: /*.h$
